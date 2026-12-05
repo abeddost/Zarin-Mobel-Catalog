@@ -460,12 +460,13 @@ const sofasRaw: Sofa[] = [
     type: "sofa",
     folder: "Marshmellow",
     images: img("Marshmellow", [
-      "PHOTO-2026-08-13-16-12-09 4.jpg","PHOTO-2026-08-13-16-12-09 2.jpg",
-      "PHOTO-2026-08-13-16-12-09 3.jpg","PHOTO-2026-08-13-16-12-09.jpg",
+      "vega-2.avif","vega-7.avif","vega-8.avif","PHOTO-2026-08-13-16-12-09 4.jpg",
+      "vega-6.avif","PHOTO-2026-08-13-16-12-09 2.jpg","PHOTO-2026-08-13-16-12-09 3.jpg",
+      "vega-4.avif","vega-5.avif","NEK-001213_kopya.avif",
       "PHOTO-2026-08-13-16-12-10 2.jpg","PHOTO-2026-08-13-16-12-10.jpg",
-      "PHOTO-2026-08-14-12-35-11.jpg",
+      "PHOTO-2026-08-14-12-35-11.jpg","stoffmusteronns.avif",
     ]),
-    coverImage: img("Marshmellow", ["PHOTO-2026-08-13-16-12-09 4.jpg"])[0],
+    coverImage: img("Marshmellow", ["vega-2.avif"])[0],
   },
   {
     id: "roma",
